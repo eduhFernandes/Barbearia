@@ -1,7 +1,7 @@
 # 💈 Sistema de Agendamento para Barbearia
 
 <p>
-    <img src="./FrontEnd/assets/img/logo-barbearia.png" width="90">
+    <img src="./assets/img/logo-barbearia.png" width="90">
 </p>
 
 <p>
@@ -22,7 +22,7 @@ O objetivo foi simular um ambiente real de negócio, permitindo que clientes rea
 Além da interface, o projeto também conta com um backend próprio, banco de dados relacional e documentação completa da API utilizando Swagger.
 
 <p align="center">
-    <img src="./FrontEnd/assets/img/ilustracao-figura-readme.png">
+    <img src="./assets/img/ilustracao-figura-readme.png">
 </p>
 
 ---
@@ -78,7 +78,7 @@ Este projeto foi desenvolvido com o objetivo de:
 Caso queira visualizar a interface do sistema:
 
 <p>
-    <img src="./FrontEnd/assets/img/barbearia.gif">
+    <img src="./assets/img/barbearia.gif">
 </p>
 
 🔗 **Deploy**
