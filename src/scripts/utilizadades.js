@@ -1,5 +1,5 @@
 const server = axios.create({
-    baseURL: 'https://agendamento-barbearia-production.up.railway.app'
+    baseURL: 'https://barbearia-backend-bnre.onrender.com'
 })
 
 export const connecting = $('.connecting')
